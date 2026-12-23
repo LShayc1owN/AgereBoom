@@ -1,0 +1,7 @@
+interface:
+  display_name: "AgereBoom"
+  short_description: "Build bold, high-impact Agere layouts"
+  brand_color: "#F671B4"
+  default_prompt: "Use $agere-boom to give this page a bold Agere layout with clear hierarchy and a strong first impact."
+policy:
+  allow_implicit_invocation: true
