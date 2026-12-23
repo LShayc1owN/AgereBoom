@@ -48,6 +48,20 @@ npx skills add LShayc1owN/AgereBoom --skill agere-boom -g -a cursor -a claude-co
 
 同时处理构图与交互时，用 Boom 定好页面层级、对齐关系和响应式布局，再用 Blossom 设计色彩、动效和组件反馈。 [AgereBlossom](https://github.com/LShayc1owN/AgereBlossom)
 
+### 更新
+
+通过 Skills CLI 从 GitHub 安装后，按安装范围执行更新。项目级命令在原项目目录运行。需要先查看是否有新版时，把 `update` 换成 `check`。 [Skills CLI 更新文档](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-update)
+
+```sh
+# 项目级安装
+npx skills update -p agere-boom
+
+# 用户级安装
+npx skills update -g agere-boom
+```
+
+手动安装时，重新下载仓库源码，用新的完整 `agere-boom` 目录替换原目录。从本地路径用 CLI 安装时，先更新该路径下的源码，再运行原来的 `skills add` 命令。更新后如果会话仍在使用旧内容，重新开启会话。
+
 ## 风格来源
 
 Research-Lab Editorial 是 Agere 为这套风格取的名字。研究笔记以早期 AI 研究机构的公开网页和设计案例为学习材料，早期 OpenAI 公开网页是其中一组样本。Boom 从这些材料中提炼版式、比例和阅读节奏，应用时使用项目自身的品牌标识和视觉素材。 [Research-Lab Editorial 视觉档案研究](references/research-lab-editorial-study.md)
