@@ -10,6 +10,12 @@ metadata:
 
 AgereBoom describes the effect a composition creates when it lands. It is Agere's approach to typography, hierarchy, proportion, spacing, and editorial layout.
 
+## Design stance
+
+> 设计其实最需要的不是约束，而是约束之前的考虑，应该引导模型往哪个方向去想。
+
+Design guidance should lead the model toward the right questions before it gives the model fixed answers. AgereBoom first considers the page's job, content relationships, visual subject, evidence, quiet areas, and reading order. Grid, type scale, image ratio, and spacing are chosen after that reasoning.
+
 Boom should make the main idea arrive quickly and make the rest of the page feel intentionally arranged around it. It creates confidence through proportion and contrast. It does not create noise by making every element loud.
 
 ## Use it for
@@ -20,7 +26,36 @@ Boom should make the main idea arrive quickly and make the rest of the page feel
 - Responsive layouts whose impact depends on scale, order, crop, or position
 - Turning a restrained interface into a more distinctive Agere presentation
 
-Use [references/research-lab-editorial-study.md](references/research-lab-editorial-study.md) when the request needs historical research-lab references or closer calibration of this learned visual direction. Use [references/layout-modes.md](references/layout-modes.md) when the page has a specific product, showcase, documentation, or long-form research purpose.
+Use [references/research-lab-editorial-study.md](references/research-lab-editorial-study.md) when the request needs historical research-lab references or closer calibration of this learned visual direction. Use [references/adjacent-reference-study.md](references/adjacent-reference-study.md) when the page needs editorial-media, research-publication, or implementation-discipline references. Use [references/google-research-detail-study.md](references/google-research-detail-study.md) when image sizing, alignment, cropping, card density, or research-media hierarchy needs detailed guidance. Use [references/layout-modes.md](references/layout-modes.md) when the page has a specific product, showcase, documentation, or long-form research purpose.
+
+## Think before styling
+
+Begin with design questions instead of immediately selecting a grid, font size, image ratio, or reference style.
+
+- What should the user understand, feel, or do first?
+- What should remain in memory after the user leaves this viewport?
+- Which material is evidence, which material carries atmosphere, and which material helps navigation?
+- What is the dominant object in this composition, and what should be quiet around it?
+- Which relationship matters most here, such as statement to proof, image to caption, title to action, or section to section?
+- What needs to remain stable while the page changes?
+- Which reference family shares the same communication problem, rather than merely a similar color or mood?
+
+Only after answering those questions should the skill choose a layout pattern or a measured starting value. State the reasoning before the value. Explain what the value protects and what could change if the content, viewport, typeface, or existing design system changes.
+
+## Flexible reference use
+
+References provide options and evidence. They do not form one combined token set.
+
+Use this thinking order when references conflict.
+
+1. Understand the user intent and the actual content.
+2. Identify the communication problem and the visual relationship that carries it.
+3. Check existing product, brand, platform, accessibility, responsive, and implementation context.
+4. Select the page mode and the reference family that best match the problem.
+5. Choose a default treatment and name the tradeoff.
+6. Keep alternative treatments available when the content or context changes.
+
+Preserve relationships such as alignment, reading order, and image evidence before matching a measured number. Scale reference values with viewport, typeface, language, content length, and existing tokens. A value is useful when it supports the reasoning behind the composition.
 
 ## What creates the Boom
 
@@ -86,7 +121,7 @@ Use this order before choosing a visual treatment.
 5. **Choose the resting surface** where the reader will do the actual reading or task.
 6. **Check the fallback** by removing the expressive carrier. The hierarchy and action must still make sense.
 
-Use this matrix as a starting point.
+Use this matrix as a starting point. A page may blend modes when it has a clear primary job. Keep one mode dominant so the result remains legible.
 
 | Page job | Information density | Boom intensity | Main carrier | Quiet area |
 | --- | --- | --- | --- | --- |
